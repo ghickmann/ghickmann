@@ -6,9 +6,9 @@
 
 ## 🚀 Sobre mim
 
-- 📚 Atualmente estudando e desenvolvendo projetos na área de TI.
-- 🛠️ Busco aprimorar meus conhecimentos por meio de projetos e trabalho em equipe.
-- 🎯 Sempre aprendendo e buscando novos desafios na tecnologia.
+-  Atualmente estudando e desenvolvendo projetos na área de TI.
+-  Busco aprimorar meus conhecimentos por meio de projetos e trabalho em equipe.
+-  Sempre aprendendo e buscando novos desafios na tecnologia.
 
 
 ## 📫 Contato
